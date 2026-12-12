@@ -1,4 +1,10 @@
+<p align="center"><img src="assets/logo.svg" width="72" alt="video logo"></p>
+
 # video
+
+> Professional, transcript-driven video editing for AI agents.
+
+**English** · [Português](README.pt-BR.md)
 
 A big skill for **professional video editing by AI agents** — born from merging the best video-editing skills found on GitHub (Remotion's official agent skills included, as method credit) into one craft-first discipline: judgment lives in ledgers, pixels render once, nothing ships unverified. **v1.1.0** adds the generated-motion track: a brief becomes a narrated, beat-synced social video — TTS voice first, Canvas/Playwright rendering, contact-sheet QC before any full render.
 
