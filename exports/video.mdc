@@ -1,7 +1,7 @@
 ---
 description: video — professional video editing for AI agents: craft (grammar of the cut, pacing, retention) + transcript-driven pipeline (EDL, review gates) + ffmpeg mastery + audio/color/captions + ~32 dual-stack recipes with hard verification rules. Apply when cutting, trimming, removing silence or mistakes, making shorts/reels/clips, adding captions, fixing washed-out color or loudness, reframing to vertical, syncing multicam, concatenating, exporting for platforms, or building videos from code/data.
 globs:
-alwaysApply: true
+alwaysApply: false
 ---
 
 # video (Cursor rules export)
