@@ -35,7 +35,7 @@ Plus a Cursor rules export at `exports/video.mdc`.
 
 **Claude Code / GLM / any SKILL.md host:**
 ```bash
-git clone https://github.com/lucasgabrieldevgg/video.git ~/.claude/skills/video
+git clone https://github.com/lucsdevgg/video.git ~/.claude/skills/video
 ```
 
 **Cursor:** copy `exports/video.mdc` to `.cursor/rules/video.mdc`.
