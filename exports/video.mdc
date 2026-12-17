@@ -6,7 +6,7 @@ alwaysApply: false
 
 # video (Cursor rules export)
 
-The condensed form of the `video` skill — the full skill lives at github.com/lucasgabrieldevgg/video; this file carries the operating rules.
+The condensed form of the `video` skill — the full skill lives at github.com/lucsdevgg/video; this file carries the operating rules.
 
 ## The edit contract
 
@@ -72,4 +72,4 @@ The condensed form of the `video` skill — the full skill lives at github.com/l
 If not, it's not done. Edits ship at *conformed and verified* — not at *plausible*.
 
 ---
-Sources & attribution: this export condenses the `video` skill (github.com/lucasgabrieldevgg/video), an original synthesis (MIT) merging nateherkai/hyperframes-student-kit (MIT), kurbaitaev/ghost-editor (MIT), louisedesadeleer/clipify (MIT), 6missedcalls/video-editing-skill (MIT), jianshuo/claude-skills (MIT), AgriciDaniel/claude-shorts (MIT), haidrrrry/claude-remotion-skill (MIT), video-db/skills (MIT), vitormenoli/claude-motion-studio-skill (generated-motion track — authorized by the author via Discord DM, October 2026; no LICENSE file upstream at merge time), with method concepts from remotion-dev/skills (official, credited), Agentchengfeng/chengfeng-videocut-skills (Apache-2.0), and oil-oil/oil-subtitle (credited), plus discovery via zhuyansen/awesome-claude-video-skills (CC0). Package versions live-verified 2026-10-13 (playwright 2026-10-15). Full credits: ATTRIBUTION.md in the repo.
+Sources & attribution: this export condenses the `video` skill (github.com/lucsdevgg/video), an original synthesis (MIT) merging nateherkai/hyperframes-student-kit (MIT), kurbaitaev/ghost-editor (MIT), louisedesadeleer/clipify (MIT), 6missedcalls/video-editing-skill (MIT), jianshuo/claude-skills (MIT), AgriciDaniel/claude-shorts (MIT), haidrrrry/claude-remotion-skill (MIT), video-db/skills (MIT), vitormenoli/claude-motion-studio-skill (generated-motion track — authorized by the author via Discord DM, October 2026; no LICENSE file upstream at merge time), with method concepts from remotion-dev/skills (official, credited), Agentchengfeng/chengfeng-videocut-skills (Apache-2.0), and oil-oil/oil-subtitle (credited), plus discovery via zhuyansen/awesome-claude-video-skills (CC0). Package versions live-verified 2026-10-13 (playwright 2026-10-15). Full credits: ATTRIBUTION.md in the repo.
